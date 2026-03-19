@@ -1,0 +1,16 @@
+{
+  "name": "ai-server",
+  "version": "1.0.0",
+  "description": "AI suggestions server using OpenRouter",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "openai": "^6.14.0"
+  }
+}
